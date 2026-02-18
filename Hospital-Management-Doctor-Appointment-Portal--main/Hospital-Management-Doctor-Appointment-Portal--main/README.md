@@ -71,7 +71,7 @@ The main idea of this project is to make it easy for **patients**, **doctors**, 
 
 
 ## 👨‍💻 Developed By
-**SURESH**  
-MERN Stack Developer  
+**Nethavath Prashanth**  
+ 
 
 
